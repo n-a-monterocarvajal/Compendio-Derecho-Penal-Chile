@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-11-14T17:13:26+00:00",
+  "actualizado_utc": "2026-12-18T16:51:24+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -481,7 +481,7 @@
       "marcador": "Código Penal.",
       "titulo_bcn": "CÓDIGO PENAL",
       "vigencia_actual": {
-        "desde": "2026-08-20",
+        "desde": "2026-12-18",
         "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -1473,6 +1473,12 @@
         },
         {
           "desde": "2026-08-20",
+          "hasta": "2026-12-17",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-18",
           "hasta": "",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -1485,7 +1491,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "0c7a24761dbd04e02746d682e64d439224e0d61f6dbb5791c58c1a72c31278b7",
+      "huella": "926c6bd4594bda7f6148f172d6a9188ca51d9b80d3e90828da869ce0602705c9",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
