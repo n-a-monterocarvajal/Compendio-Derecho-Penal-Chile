@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-18T16:51:24+00:00",
+  "actualizado_utc": "2027-01-01T18:56:13+00:00",
   "fuentes": {
     "242302": {
       "id_norma": "242302",
@@ -2726,8 +2726,8 @@
       "marcador": "Ley N.º 19.640, que establece la Ley Orgánica Constitucional del Ministerio Público.",
       "titulo_bcn": "ESTABLECE LA LEY ORGANICA CONSTITUCIONAL DEL MINISTERIO PUBLICO",
       "vigencia_actual": {
-        "desde": "2026-05-01",
-        "hasta": "2026-12-31",
+        "desde": "2027-01-01",
+        "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -2879,30 +2879,24 @@
         {
           "desde": "2026-05-01",
           "hasta": "2026-12-31",
-          "tipo": "2",
-          "descripcion": "Última Versión"
+          "tipo": "1",
+          "descripcion": "Intermedio"
         },
         {
           "desde": "2027-01-01",
           "hasta": "",
-          "tipo": "7",
-          "descripcion": "Con Vigencia Diferida por Fecha"
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
       "fecha_version": "1999-10-15",
       "fecha_actualizacion_texto": "1999-10-15",
       "eventos_pendientes": [],
       "diferido": {
-        "presente": true,
-        "alertas": [
-          {
-            "clase": "diferido",
-            "texto": "Tiene texto diferido",
-            "mensaje": "Con modificaciones que regirán a contar del 01-ENE-2027"
-          }
-        ]
+        "presente": false,
+        "alertas": []
       },
-      "huella": "db3ac9255621865a78744813b3844d66cb8f0852d6234218e5dd6c0a3189b3e5",
+      "huella": "5d233b8cd76086ea17a7287ad28d4affc92a5277237ebf907e0a1c839ca93589",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
